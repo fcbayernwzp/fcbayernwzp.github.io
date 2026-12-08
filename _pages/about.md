@@ -83,6 +83,18 @@ In the corporate world, I am currently the Senior Staff Software Engineer/Resear
 ## Selected Recent Publications
 
 <div class="pub-entry">
+<div class="pub-img">
+<img src="/images/publications/neurips2026_icrm.png" alt="ICRM">
+</div>
+<div class="pub-text">
+<div class="pub-title"><a href="https://arxiv.org/pdf/2602.08819">Bayesian Preference Learning for Test-Time Steerable Reward Models</a></div>
+<div class="pub-authors">Jiwoo Hong*, Shao Tang*, <strong>Zhipeng Wang</strong></div>
+<div class="pub-venue">NeurIPS 2026 (* equal contribution)</div>
+<div class="pub-links">[<a href="https://arxiv.org/pdf/2602.08819">Paper</a>]</div>
+</div>
+</div>
+
+<div class="pub-entry">
   <div class="pub-img">
     <img src="/images/publications/acl2026_distill_essence.png" alt="Distilling the Essence">
   </div>
